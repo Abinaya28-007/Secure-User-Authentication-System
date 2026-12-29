@@ -1,0 +1,9 @@
+﻿@"
+node_modules/
+**/node_modules/
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+"@ | Set-Content -Encoding utf8 .gitignore
